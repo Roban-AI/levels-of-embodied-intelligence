@@ -1,0 +1,252 @@
+{
+  "paper": {
+    "version": "v1.152",
+    "date": "2026-12-04",
+    "arxiv_id": "2612.05701",
+    "arxiv": "https://arxiv.org/abs/2612.05701",
+    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "pdf": "https://arxiv.org/pdf/2612.05701",
+    "authors": [
+      {
+        "given-names": "Shiyu",
+        "family-names": "Huang"
+      },
+      {
+        "given-names": "Junjie",
+        "family-names": "He"
+      },
+      {
+        "given-names": "Lianrui",
+        "family-names": "Fan"
+      },
+      {
+        "given-names": "Qize",
+        "family-names": "Yu"
+      },
+      {
+        "given-names": "Zetian",
+        "family-names": "Song"
+      },
+      {
+        "given-names": "Wenxuan",
+        "family-names": "Song"
+      },
+      {
+        "given-names": "Ieng Hou",
+        "family-names": "U"
+      },
+      {
+        "given-names": "Peiyan",
+        "family-names": "Li"
+      },
+      {
+        "given-names": "Yifan",
+        "family-names": "Xie"
+      },
+      {
+        "given-names": "Jinkun",
+        "family-names": "Liu"
+      },
+      {
+        "given-names": "Wen-Tse",
+        "family-names": "Chen"
+      },
+      {
+        "given-names": "Ji",
+        "family-names": "Xie"
+      },
+      {
+        "given-names": "Yue",
+        "family-names": "Chen"
+      },
+      {
+        "given-names": "Yuran",
+        "family-names": "Wang"
+      },
+      {
+        "given-names": "Kaixuan",
+        "family-names": "Wang"
+      },
+      {
+        "given-names": "Hongming",
+        "family-names": "Chen"
+      },
+      {
+        "given-names": "Jiadi",
+        "family-names": "You"
+      },
+      {
+        "given-names": "Yiming",
+        "family-names": "Qin"
+      },
+      {
+        "given-names": "Bowen",
+        "family-names": "Ping"
+      },
+      {
+        "given-names": "Qiao",
+        "family-names": "Sun"
+      },
+      {
+        "given-names": "Weijie",
+        "family-names": "Wang"
+      },
+      {
+        "given-names": "Wenbo",
+        "family-names": "Zhang"
+      },
+      {
+        "given-names": "Feng",
+        "family-names": "Chen"
+      },
+      {
+        "given-names": "Akide",
+        "family-names": "Liu"
+      },
+      {
+        "given-names": "Biao",
+        "family-names": "Wu"
+      },
+      {
+        "given-names": "Haoxiao",
+        "family-names": "Wang"
+      },
+      {
+        "given-names": "Chenyangguang",
+        "family-names": "Zhang"
+      },
+      {
+        "given-names": "Feng",
+        "family-names": "Tian"
+      },
+      {
+        "given-names": "Huichi",
+        "family-names": "Zhou"
+      },
+      {
+        "given-names": "Yuxuan",
+        "family-names": "Huang"
+      },
+      {
+        "given-names": "Lihui",
+        "family-names": "Niu"
+      },
+      {
+        "given-names": "Jiangyou",
+        "family-names": "Zhu"
+      },
+      {
+        "given-names": "Junjia",
+        "family-names": "Xu"
+      },
+      {
+        "given-names": "Shuai",
+        "family-names": "Chen"
+      },
+      {
+        "given-names": "Hanwu",
+        "family-names": "Liu"
+      },
+      {
+        "given-names": "Jiaqi",
+        "family-names": "Zhang"
+      },
+      {
+        "given-names": "Zeyu",
+        "family-names": "Zhang"
+      },
+      {
+        "given-names": "Chang",
+        "family-names": "Liu"
+      },
+      {
+        "given-names": "Zexi",
+        "family-names": "Li"
+      },
+      {
+        "given-names": "Yifei",
+        "family-names": "Sun"
+      },
+      {
+        "given-names": "Zizhe",
+        "family-names": "Xu"
+      },
+      {
+        "given-names": "Jie",
+        "family-names": "Hu"
+      },
+      {
+        "given-names": "Donny Y.",
+        "family-names": "Chen"
+      },
+      {
+        "given-names": "Jiawang",
+        "family-names": "Bian"
+      },
+      {
+        "given-names": "Chenjia",
+        "family-names": "Bai"
+      },
+      {
+        "given-names": "Mengdi",
+        "family-names": "Xu"
+      },
+      {
+        "given-names": "Yan",
+        "family-names": "Huang"
+      },
+      {
+        "given-names": "Bin",
+        "family-names": "Fang"
+      },
+      {
+        "given-names": "Yao",
+        "family-names": "Mu"
+      },
+      {
+        "given-names": "Zhongyu",
+        "family-names": "Li"
+      },
+      {
+        "given-names": "Xinhu",
+        "family-names": "Zheng"
+      },
+      {
+        "given-names": "Haoang",
+        "family-names": "Li"
+      },
+      {
+        "given-names": "Hongsheng",
+        "family-names": "Li"
+      },
+      {
+        "given-names": "Jeff",
+        "family-names": "Schneider"
+      },
+      {
+        "given-names": "Wenbo",
+        "family-names": "Ding"
+      },
+      {
+        "given-names": "Ping",
+        "family-names": "Luo"
+      },
+      {
+        "given-names": "Baoqiu",
+        "family-names": "Cui"
+      }
+    ]
+  },
+  "repository_url": "https://github.com/Roban-AI/levels-of-embodied-intelligence",
+  "project_url": "https://roban-ai.github.io/blog/levels-of-embodied-intelligence/",
+  "audit": {
+    "cutoff": "2026-10-13"
+  },
+  "news": [
+    {
+      "date": "2026-12-04",
+      "en": "**[arXiv Release]** Our paper *Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots* is now live on [arXiv (2612.05701)](https://arxiv.org/abs/2612.05701), alongside the [interactive project page](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/) and this companion repository.",
+      "zh": "**[arXiv 发布]** 论文《具身智能分级：迈向自进化机器人的愿景与路线图》已正式上线 [arXiv (2612.05701)](https://arxiv.org/abs/2612.05701)，配套[交互式项目主页](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/)与本开源仓库同步公开。"
+    }
+  ]
+}

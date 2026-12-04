@@ -1,0 +1,17 @@
+name: Correct an entry
+description: Fix a statement, citation, link or presentation issue.
+title: "[Correction] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Entry or location
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: Include a supporting source or screenshot where useful.
+    validations:
+      required: true

@@ -1,0 +1,347 @@
+{
+  "topics": [
+    {
+      "id": "foundations",
+      "title": {
+        "en": "Intelligence and learning foundations",
+        "zh": "智能与学习基础"
+      },
+      "description": {
+        "en": "Intelligence, adaptive control and general learning.",
+        "zh": "智能概念、自适应控制与通用学习。"
+      },
+      "subtopics": []
+    },
+    {
+      "id": "data",
+      "title": {
+        "en": "Data and robot experience",
+        "zh": "数据与机器人经验"
+      },
+      "description": {
+        "en": "Demonstrations, augmentation and autonomous collection.",
+        "zh": "示教、数据增强与自主采集。"
+      },
+      "subtopics": [
+        {
+          "id": "demonstrations",
+          "title": {
+            "en": "Demonstration datasets",
+            "zh": "示教数据集"
+          }
+        },
+        {
+          "id": "augmentation",
+          "title": {
+            "en": "Demonstration generation",
+            "zh": "示教生成"
+          }
+        },
+        {
+          "id": "autonomous-collection",
+          "title": {
+            "en": "Autonomous collection",
+            "zh": "自主采集"
+          }
+        }
+      ]
+    },
+    {
+      "id": "world-models",
+      "title": {
+        "en": "World models and simulation",
+        "zh": "世界模型与仿真"
+      },
+      "description": {
+        "en": "Predictive models used for practice and control.",
+        "zh": "服务于练习与控制的预测模型。"
+      },
+      "subtopics": [
+        {
+          "id": "learned-dynamics",
+          "title": {
+            "en": "Learned dynamics",
+            "zh": "学习动力学"
+          }
+        },
+        {
+          "id": "imagined-practice",
+          "title": {
+            "en": "Imagined practice",
+            "zh": "想象练习"
+          }
+        },
+        {
+          "id": "auxiliary-video-training",
+          "title": {
+            "en": "Video supervision for actions",
+            "zh": "面向动作的视频监督"
+          }
+        },
+        {
+          "id": "predictive-action-features",
+          "title": {
+            "en": "Predictive features at inference",
+            "zh": "推理时的预测特征"
+          }
+        }
+      ]
+    },
+    {
+      "id": "policies",
+      "title": {
+        "en": "Policies and agent harnesses",
+        "zh": "策略与智能体执行框架"
+      },
+      "description": {
+        "en": "Action models, tools and execution interfaces.",
+        "zh": "动作模型、工具与执行接口。"
+      },
+      "subtopics": [
+        {
+          "id": "vla",
+          "title": {
+            "en": "Vision-language-action policies",
+            "zh": "视觉语言动作策略"
+          }
+        },
+        {
+          "id": "agent-harnesses",
+          "title": {
+            "en": "Agent harnesses",
+            "zh": "智能体执行框架"
+          }
+        },
+        {
+          "id": "predictive-policies",
+          "title": {
+            "en": "Predictive action policies",
+            "zh": "预测式动作策略"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grounding-motion",
+      "title": {
+        "en": "Grounding, grasping and motion",
+        "zh": "落地、抓取与运动规划"
+      },
+      "description": {
+        "en": "Spatial requirements and executable movement.",
+        "zh": "从空间约束走向可执行动作。"
+      },
+      "subtopics": [
+        {
+          "id": "spatial-grounding",
+          "title": {
+            "en": "Spatial grounding",
+            "zh": "空间落地"
+          }
+        },
+        {
+          "id": "grasp-generation",
+          "title": {
+            "en": "Grasp generation",
+            "zh": "抓取生成"
+          }
+        },
+        {
+          "id": "motion-planning",
+          "title": {
+            "en": "Motion planning",
+            "zh": "运动规划"
+          }
+        }
+      ]
+    },
+    {
+      "id": "robot-systems",
+      "title": {
+        "en": "Navigation and complete robot systems",
+        "zh": "导航与完整机器人系统"
+      },
+      "description": {
+        "en": "Navigation and coordinated mobile manipulation.",
+        "zh": "导航与协调移动操作。"
+      },
+      "subtopics": [
+        {
+          "id": "navigation",
+          "title": {
+            "en": "Navigation",
+            "zh": "导航"
+          }
+        },
+        {
+          "id": "mobile-manipulation",
+          "title": {
+            "en": "Mobile manipulation",
+            "zh": "移动操作"
+          }
+        },
+        {
+          "id": "whole-body-control",
+          "title": {
+            "en": "Whole-body control",
+            "zh": "全身控制"
+          }
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "title": {
+        "en": "Memory, context and skills",
+        "zh": "记忆、上下文与技能"
+      },
+      "description": {
+        "en": "Scene state, reusable procedures and contextual experience.",
+        "zh": "场景状态、可复用程序与上下文经验。"
+      },
+      "subtopics": [
+        {
+          "id": "scene-memory",
+          "title": {
+            "en": "Scene memory",
+            "zh": "场景记忆"
+          }
+        },
+        {
+          "id": "procedural-memory",
+          "title": {
+            "en": "Procedural memory and skills",
+            "zh": "程序记忆与技能"
+          }
+        },
+        {
+          "id": "in-context-learning",
+          "title": {
+            "en": "In-context learning",
+            "zh": "上下文学习"
+          }
+        }
+      ]
+    },
+    {
+      "id": "improvement",
+      "title": {
+        "en": "Feedback and self-improvement",
+        "zh": "反馈与自我改进"
+      },
+      "description": {
+        "en": "Policy refinement, reward design and retained agent changes.",
+        "zh": "策略改进、奖励设计与智能体持久更新。"
+      },
+      "subtopics": [
+        {
+          "id": "policy-refinement",
+          "title": {
+            "en": "Policy refinement",
+            "zh": "策略改进"
+          }
+        },
+        {
+          "id": "reward-design",
+          "title": {
+            "en": "Reward design",
+            "zh": "奖励设计"
+          }
+        },
+        {
+          "id": "agent-improvement",
+          "title": {
+            "en": "Agent self-improvement",
+            "zh": "智能体自我改进"
+          }
+        }
+      ]
+    },
+    {
+      "id": "interaction",
+      "title": {
+        "en": "Multimodal interaction and dexterity",
+        "zh": "多模态交互与灵巧操作"
+      },
+      "description": {
+        "en": "Vision, speech, force and contact information.",
+        "zh": "视觉、语音、力与接触信息。"
+      },
+      "subtopics": [
+        {
+          "id": "audiovisual",
+          "title": {
+            "en": "Audio-visual interaction",
+            "zh": "视听交互"
+          }
+        },
+        {
+          "id": "force-and-contact",
+          "title": {
+            "en": "Force and contact",
+            "zh": "力与接触"
+          }
+        }
+      ]
+    },
+    {
+      "id": "evaluation",
+      "title": {
+        "en": "Evaluation and benchmarks",
+        "zh": "评测框架与基准"
+      },
+      "description": {
+        "en": "Reusable evaluation interfaces and physical trials.",
+        "zh": "可复用评测接口与真实机器人测试。"
+      },
+      "subtopics": [
+        {
+          "id": "evaluation-harnesses",
+          "title": {
+            "en": "Evaluation harnesses",
+            "zh": "评测框架"
+          }
+        },
+        {
+          "id": "physical-evaluation",
+          "title": {
+            "en": "Physical evaluation",
+            "zh": "真机评测"
+          }
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": {
+        "en": "Safe learning and deployment",
+        "zh": "安全学习与部署"
+      },
+      "description": {
+        "en": "Constraints on updating and operating robot policies.",
+        "zh": "机器人策略更新与运行的约束。"
+      },
+      "subtopics": [
+        {
+          "id": "safe-policy-updates",
+          "title": {
+            "en": "Safe policy updates",
+            "zh": "安全策略更新"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-surveys",
+      "title": {
+        "en": "Related surveys and perspectives",
+        "zh": "相关综述与前瞻观点"
+      },
+      "description": {
+        "en": "Broader perspectives on embodied intelligence and agents.",
+        "zh": "具身智能与智能体的整体视角。"
+      },
+      "subtopics": []
+    }
+  ]
+}

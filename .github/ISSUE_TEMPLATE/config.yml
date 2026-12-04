@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the contribution guide
+    url: https://github.com/Roban-AI/levels-of-embodied-intelligence/blob/main/CONTRIBUTING.md
+    about: Scope, evidence requirements and how to make a focused contribution.
+  - name: Explore the project page
+    url: https://roban-ai.github.io/blog/levels-of-embodied-intelligence/
+    about: Framework, technical routes and interactive research figures.

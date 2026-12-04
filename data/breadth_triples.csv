@@ -1,0 +1,101 @@
+system,level,breadth_label,task_families,task_basis,embodiments,emb_basis,environments,env_basis,source
+ACT/ALOHA,1,narrow,6-7 simulated + real tasks (measured),measured-or-paper-reported,ALOHA bimanual,measured-or-paper-reported,lab,measured-or-paper-reported,https://arxiv.org/abs/2304.13705
+Diffusion Policy,1,narrow,12 tasks / 4 suites (measured),measured-or-paper-reported,2 arm platforms,measured-or-paper-reported,lab,measured-or-paper-reported,https://arxiv.org/abs/2303.04137
+QT-Opt,1,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/1806.10293
+TossingBot,1,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/1903.11239
+RT-1,1,narrow,"~700 tasks, 18 categories (measured)",measured-or-paper-reported,single mobile manipulator,measured-or-paper-reported,office kitchen,measured-or-paper-reported,https://arxiv.org/abs/2212.06817
+DreamerV3,1,per-env,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2301.04104
+BC-Z,1.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2202.02005
+RoboAgent,1.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2309.01918
+PaLM-E,2,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2303.03378
+RT-2,2,broad,many (web-scale VL co-training),measured-or-paper-reported,1 arm family; transfers unmeasured,measured-or-paper-reported,varied kitchens; lab,measured-or-paper-reported,https://arxiv.org/abs/2307.15818
+Octo,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2405.12213
+OpenVLA,2,broad,29 real-robot tasks out-of-the-box; four LIBERO suites after fine-tuning,measured-or-paper-reported,WidowX + Google Robot out-of-the-box; Franka fine-tuned; P4 comparison unreported,measured-or-paper-reported,real-robot setups and LIBERO simulation,measured-or-paper-reported,https://arxiv.org/abs/2406.09246
+pi0,2,broad,5 out-of-box tasks; further task-specific fine-tuning,measured-or-paper-reported,7 robot configurations in training; P4 transfer comparison unreported,measured-or-paper-reported,physical indoor task settings; home deployment unreported,measured-or-paper-reported,https://arxiv.org/abs/2410.24164
+RDT-1B,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2410.07864
+GR-2,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2410.06158
+pi0-FAST,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2501.09747
+SmolVLA,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2506.01844
+Dita,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2503.19757
+FP3,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2503.08950
+EO-1,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2508.21112
+ChatVLA,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2502.14420
+DeMaVLA,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2605.31286
+Facet-0,2,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2609.01596
+Helix,2,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://www.figure.ai/news/helix
+GR00T N1,2,broad,humanoid suites,measured-or-paper-reported,humanoid (training scope),measured-or-paper-reported,lab,measured-or-paper-reported,https://arxiv.org/abs/2503.14734
+Gemini Robotics 1.5,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://deepmind.google/models/gemini-robotics/
+RoboCat,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2306.11706
+pi0.5,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://www.physicalintelligence.company/blog/pi05
+HIL-SERL,2.5,narrow,12 task results + 1 chained assembly; not P4 categories,measured-or-paper-reported,single- and dual-arm setups; specific models unverified,measured-or-paper-reported,lab,measured-or-paper-reported,https://arxiv.org/abs/2410.21845
+AutoRT,2.5,narrow,fleet task mix (measured at fleet level),measured-or-paper-reported,53 robot devices used; distinct embodiments and P4 transfer not established,measured-or-paper-reported,real offices/kitchens,measured-or-paper-reported,https://arxiv.org/abs/2401.12963
+ENPIRE,2.5,narrow,5 tasks (measured),measured-or-paper-reported,Franka,measured-or-paper-reported,lab,measured-or-paper-reported,https://arxiv.org/abs/2606.19980
+VLA-RFT,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2510.00406
+DexFlyWheel,2.5,narrow,deformable manipulation family,measured-or-paper-reported,dual-arm,measured-or-paper-reported,sim+lab,measured-or-paper-reported,https://arxiv.org/abs/2509.23829
+AdaDemo,2.5,mid,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2404.07428
+GenSim,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2310.01361
+Eureka,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2310.12931
+Voyager,2.5,narrow,open-ended Minecraft (measured in-world),measured-or-paper-reported,virtual agent,measured-or-paper-reported,virtual (Minecraft),measured-or-paper-reported,https://arxiv.org/abs/2305.16291
+CLARE,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2601.09512
+Self-Evolving Humanoids,n/a,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2609.13236
+LYRA,3p,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2509.18597
+HiMe,3p,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://proceedings.mlr.press/v306/ji26k.html
+Ella,3p,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2506.24019
+Skill-Harness Evolution,3p,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2608.11350
+Open X-Embodiment,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2310.08864
+Genie 3,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/
+COSMOS,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2501.03575
+V-JEPA 2,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2506.09985
+UniSim,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2310.06114
+Ctrl-World,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2510.10125
+CLAP,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2608.27406
+SayCan,2,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2204.01691
+VoxPoser,2,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2307.05973
+ReKep,2,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2409.01652
+Where2Act,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2101.02692
+VRB,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2304.08488
+RT-Affordance,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2411.02704
+AFUN,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2606.02551
+Qwen-VLA,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2605.30280
+RynnBrain 1.1,2,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2607.17977
+SuperNav,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2610.12126
+Harness VLA (RPent),2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2607.08448
+pi0.7,2.5,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2604.15483
+GigaBrain-0.5M*,2.5,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2602.12099
+KUAVO-VLA-1.0,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://model.lejurobot.com/kuavo-vla-1
+Isaac-0.5,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://www.perceptron.inc/blog/introducing-isaac-0-5
+τ0-VLA,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2608.16885
+TurboVLA,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2607.27205
+Xiaomi-Robotics-1,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2607.15330
+FabriVLA,2,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2607.08575
+DM0.5,2.5,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://github.com/dexmal/opendm
+LingBot-VLA 2.0,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2607.06403
+Qwen-RobotManip,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2606.17846
+Hy-Embodied-0.5-VLA,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2606.14409
+Wall-OSS-0.5,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2605.30877
+Era0,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://robochallenge.ai/
+StarVLA,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2604.05014
+GEN-1,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://generalistai.com/blog/gen-1
+Xiaomi-Robotics-0,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2602.12684
+Spirit-v1.5,2,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://huggingface.co/Spirit-AI-robotics/Spirit-v1.5
+GO-1,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2503.06669
+RoboVLMs,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2412.14058
+RISE,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2608.20430
+LingBot-VA 2.0,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2607.08639
+ABot-M0,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2602.11236
+GEN-0,2,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://generalistai.com/blog/gen-0
+ABot-M0.5,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2607.00678
+WALL-WM,n/a,n/a,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2606.01955
+EmbodiedEvo,2.5,narrow,RoboDojo 42 tasks (measured),measured-or-paper-reported,dual-arm sim,measured-or-paper-reported,sim (RoboDojo),measured-or-paper-reported,https://arxiv.org/abs/2610.18867
+ALOHA Unleashed,1,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2410.13126
+Zero2Skill,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2607.14047
+Learning While Deploying,2.5,broad,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2605.00416
+FIND,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2609.32069
+EmbodiedSmith,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2610.07969
+Zetta,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2608.16590
+DynaMem,2,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2411.04999
+ECHO,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2605.10993
+C-NAV,2.5,narrow,training-scope,training-scope-inferred,training-scope,training-scope-inferred,training-scope,training-scope-inferred,https://arxiv.org/abs/2510.20685
+pi*0.6,2.5,mid,"deployment-task family (measured, per-task gains)",measured-or-paper-reported,single arm fleet,measured-or-paper-reported,real deployments,measured-or-paper-reported,https://arxiv.org/abs/2511.14759
+DayDreamer,1,narrow,locomotion and manipulation and navigation tasks,measured-or-paper-reported,4 robot platforms; P4 transfer comparison unreported,measured-or-paper-reported,lab,measured-or-paper-reported,https://arxiv.org/abs/2206.14176
+Gemini 4 Argon,2.5,narrow,blog-demonstrated pick-place + VLA training,measured-or-paper-reported,real arms (blog),measured-or-paper-reported,real (blog),measured-or-paper-reported,https://developers.googleblog.com/gemini-4-argon-for-robotics/

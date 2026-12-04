@@ -1,0 +1,4 @@
+# Optional: only needed to regenerate figures/levels_matrix.{png,pdf}.
+# Standard data/document validation uses Python's standard library alone.
+# Figure bytes depend on the full Python/font/rendering environment.
+matplotlib>=3.8,<4

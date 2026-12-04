@@ -1,0 +1,16 @@
+Scope of the repository license
+===============================
+
+LICENSE covers original repository scripts, documentation and curation text.
+It does not relicense the companion manuscript, its illustrations, logos,
+third-party papers, datasets, software, videos or other linked material.
+Those materials remain subject to their respective owners' terms.
+
+assets/research-landscape.png is the unchanged six-level illustration from
+the companion paper arXiv:2612.05701 (v1.152, 2026-12-04), included to
+identify and explain that work. No separate artwork license is granted by this
+repository.
+
+Facts and resource links are supplied for research navigation. Descriptive
+notes and audit judgments should be attributed to this repository and read
+with their source, version and evaluation scope.

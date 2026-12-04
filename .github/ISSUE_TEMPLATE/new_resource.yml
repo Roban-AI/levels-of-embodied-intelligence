@@ -1,0 +1,20 @@
+name: Suggest a paper or resource
+description: Recommend a work or add its official links.
+title: "[Resource] "
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Paper title and primary link
+    validations:
+      required: true
+  - type: textarea
+    id: topic
+    attributes:
+      label: Suggested category
+      description: A short explanation is welcome. English or 中文 both work.
+  - type: textarea
+    id: links
+    attributes:
+      label: Official links
+      description: Add Code, Project, Data or Model links if available.

@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "note": "Canonical P1-P5 specification. Prose in sections*/SUPP.tex quotes these values; the normative gate map is rendered by gen_gate_table.py. Decisions: 8-week window = P1 MINIMUM gate; 3-month = roadmap TARGET (subsumes the minimum); ceiling-aware alternative is OFFICIAL; hardware-in-the-loop is a hard L5 requirement.",
+    "decided": "2026-10-22",
+    "revision": "2026-11-16"
+  },
+  "gates": {
+    "P1": {
+      "name_en": "Post-deployment improvement (L3 gate)",
+      "window_weeks_min": 8,
+      "roadmap_target_months": 3,
+      "improvement_default": ">= +10 percentage points on a preregistered suite, paired bootstrap CI lower bound > 0",
+      "improvement_ceiling_alternative": "for baselines >=90%: >=50% relative error-rate reduction, per-task CIs",
+      "ceiling_alternative_official": true,
+      "intervention_budget": "<=10 human corrective interventions / 100 episodes, logged",
+      "no_update_comparison": "Required for attribution (P5 core): a matched control disables the claimed persistent update in weights, context, or harness.",
+      "comparison_implementation": "Recommended: a same-duration, same-hardware practice-off run. Alternatives must explain how environment familiarity and evaluator drift are controlled.",
+      "dagger_ledger": "No current provisional rows. pi*0.6 re-audited 2026-10-26 to candidate: bounded intervention and P5 core attribution remain unestablished in the ledger in addition to developer-run triggering. Future exceptions must establish all unrelaxed gates; no exception certifies full L3.",
+      "dagger_window_weeks_min": 2
+    },
+    "P2": {
+      "name_en": "Self-generated persistent updates (L3 support, substrate-aware)",
+      "substrates": {
+        "weights": "positive, provenance-logged share of self-generated training experience",
+        "context": "persistent, self-curated memory corpus with logged provenance",
+        "harness": "self-written code or skills with logged execution validation"
+      },
+      "common_requirement": "a traceable, ablation-supported autonomous persistent update on the system's substrate",
+      "cross_substrate_raw_comparison": false,
+      "removal_ablation": "reporting item (recommended), not a hard gate"
+    },
+    "P3": {
+      "name_en": "Retention (L4 gate)",
+      "metric": "R = macro-average of per-task relative retention, each ratio capped at 1",
+      "pass_rule": "R >= threshold AND min_i R_i >= 0.8 (no old task may fall to zero); report both"
+    },
+    "P4": {
+      "name_en": "Breadth (including embodiment transfer)",
+      "rule": "three banded dimensions (task families, embodiments, environments); overall label = weakest dimension",
+      "zero_shot_bar": "zero-shot success > half of per-embodiment fine-tuned baseline"
+    },
+    "P5": {
+      "name_en": "Substrate attribution",
+      "role": "Core attribution of the claimed persistent update is required for a level claim; per-substrate shares and human-feedback removal ablations are reporting items."
+    }
+  },
+  "gate_map": {
+    "L3": {
+      "label_en": "L3",
+      "label_cn": "L3",
+      "gates_en": "P1 + P2 + bounded intervention + attribution of the claimed update (P5 core)",
+      "gates_cn": "P1 + P2 + 人工介入有界 + 所主张更新的基质归因(P5 核心)",
+      "budget_en": "$\\leq$10 corrections / 100 episodes, logged",
+      "budget_cn": "$\\leq$10 次/100 回合，留痕"
+    },
+    "L3dagger": {
+      "label_en": "L3$\\dagger$",
+      "label_cn": "L3$\\dagger$",
+      "gates_en": "At most one gate relaxed; explicitly log the exception and unresolved evidence",
+      "gates_cn": "最多放宽一项门槛；明确记录例外及未解决证据",
+      "budget_en": "Same logged intervention budget; provisional is not a full pass",
+      "budget_cn": "相同留痕干预预算；暂定不等于完整通过"
+    },
+    "L4": {
+      "label_en": "L4",
+      "label_cn": "L4",
+      "gates_en": "L3 + P3 $\\geq$95\\% + autonomous curriculum initiation",
+      "gates_cn": "L3 + P3 $\\geq$95\\% + 自主发起课程",
+      "budget_en": "no human-initiated cycles",
+      "budget_cn": "无人类发起的周期"
+    },
+    "L5": {
+      "label_en": "L5",
+      "label_cn": "L5",
+      "gates_en": "L4 + verified improvement of the learner itself (P5 across cycles) + hardware-in-the-loop (model, data, and hardware; see \\Cref{sec:transitions})",
+      "gates_cn": "L4 + 学习器自身改进经跨周期验证(P5) + 硬件在环(模型、数据与硬件，见第六部分)",
+      "budget_en": "none",
+      "budget_cn": "无"
+    }
+  }
+}

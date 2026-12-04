@@ -1,0 +1,17 @@
+name: Discuss a system placement
+description: Suggest a change to a recorded LoEI annotation.
+title: "[Placement] "
+body:
+  - type: input
+    id: system
+    attributes:
+      label: System and version
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change and supporting source
+      description: Link the original work and relevant experiment or passage.
+    validations:
+      required: true

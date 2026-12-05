@@ -12,9 +12,15 @@
 [![论文清单](assets/badges/catalog.svg)](#paper-list)
 [![参与贡献](assets/badges/contribute.svg)](CONTRIBUTING.md)
 
-[**arXiv 论文**]({{PAPER_ARXIV}}) · [**PDF**]({{PAPER_PDF}}) · [**项目页面**]({{PROJECT_URL}}) · [最新动态](#news) · [论文清单](#paper-list) · [引用](#citation)
+[**arXiv 论文**]({{PAPER_ARXIV}}) · [**PDF**]({{PAPER_PDF}}) · [**项目页面**]({{PROJECT_URL}}) · [最新动态](#news) · [视频概览](#video) · [论文清单](#paper-list) · [引用](#citation)
 
 </div>
+
+在许多机器人系统中，收集什么经验、何时学习、保留哪些更新，仍由人来决定。**具身智能分级（LoEI）**把机器人管理自身学习的能力视为具身智能的一部分，与其能够胜任的任务广度一起考察。
+
+我们关注的是**完整的部署系统**。持久改进可以发生在策略权重、持久记忆、可执行技能、工具和代码中；机器人的形态与硬件，也会影响它能学习什么、如何行动。
+
+![学习自主性的六个等级：从工程化控制到改进学习系统。](assets/research-landscape.png)
 
 <a id="news"></a>
 
@@ -22,11 +28,11 @@
 
 {{NEWS_ZH}}
 
-在许多机器人系统中，收集什么经验、何时学习、保留哪些更新，仍由人来决定。**具身智能分级（LoEI）**把机器人管理自身学习的能力视为具身智能的一部分，与其能够胜任的任务广度一起考察。
+<a id="video"></a>
 
-我们关注的是**完整的部署系统**。持久改进可以发生在策略权重、持久记忆、可执行技能、工具和代码中；机器人的形态与硬件，也会影响它能学习什么、如何行动。
+## 视频概览
 
-![学习自主性的六个等级：从工程化控制到改进学习系统。](assets/research-landscape.png)
+https://github.com/user-attachments/assets/7b2e1d39-8644-4716-8516-3560e3b30ac4
 
 <a id="six-levels"></a>
 

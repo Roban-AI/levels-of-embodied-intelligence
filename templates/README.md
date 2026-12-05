@@ -12,9 +12,15 @@
 [![Papers](assets/badges/catalog.svg)](#paper-list)
 [![Contribute](assets/badges/contribute.svg)](CONTRIBUTING.md)
 
-[**arXiv Paper**]({{PAPER_ARXIV}}) · [**PDF**]({{PAPER_PDF}}) · [**Project Page**]({{PROJECT_URL}}) · [News](#news) · [Paper List](#paper-list) · [Citation](#citation)
+[**arXiv Paper**]({{PAPER_ARXIV}}) · [**PDF**]({{PAPER_PDF}}) · [**Project Page**]({{PROJECT_URL}}) · [News](#news) · [Video](#video) · [Paper List](#paper-list) · [Citation](#citation)
 
 </div>
+
+In many robot systems, people still decide what experience to collect, when to learn, and which updates to retain. **Levels of Embodied Intelligence (LoEI)** treats a robot's ability to manage its own learning as part of embodied intelligence, alongside the breadth of tasks it can perform.
+
+We take the **complete deployed system** as the unit of analysis. Lasting improvements can reside in policy weights, persistent memory, executable skills, tools, and code; the robot's body and hardware also shape what it can learn and do.
+
+![Six levels of learning autonomy, from engineered control to improving the learning system.](assets/research-landscape.png)
 
 <a id="news"></a>
 
@@ -22,11 +28,11 @@
 
 {{NEWS}}
 
-In many robot systems, people still decide what experience to collect, when to learn, and which updates to retain. **Levels of Embodied Intelligence (LoEI)** treats a robot's ability to manage its own learning as part of embodied intelligence, alongside the breadth of tasks it can perform.
+<a id="video"></a>
 
-We take the **complete deployed system** as the unit of analysis. Lasting improvements can reside in policy weights, persistent memory, executable skills, tools, and code; the robot's body and hardware also shape what it can learn and do.
+## Overview video
 
-![Six levels of learning autonomy, from engineered control to improving the learning system.](assets/research-landscape.png)
+https://github.com/user-attachments/assets/7b2e1d39-8644-4716-8516-3560e3b30ac4
 
 <a id="six-levels"></a>
 

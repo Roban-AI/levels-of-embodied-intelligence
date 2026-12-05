@@ -12,9 +12,15 @@
 [![Papers](assets/badges/catalog.svg)](#paper-list)
 [![Contribute](assets/badges/contribute.svg)](CONTRIBUTING.md)
 
-[**arXiv Paper**](https://arxiv.org/abs/2612.05701) · [**PDF**](https://arxiv.org/pdf/2612.05701) · [**Project Page**](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/) · [News](#news) · [Paper List](#paper-list) · [Citation](#citation)
+[**arXiv Paper**](https://arxiv.org/abs/2612.05701) · [**PDF**](https://arxiv.org/pdf/2612.05701) · [**Project Page**](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/) · [News](#news) · [Video](#video) · [Paper List](#paper-list) · [Citation](#citation)
 
 </div>
+
+In many robot systems, people still decide what experience to collect, when to learn, and which updates to retain. **Levels of Embodied Intelligence (LoEI)** treats a robot's ability to manage its own learning as part of embodied intelligence, alongside the breadth of tasks it can perform.
+
+We take the **complete deployed system** as the unit of analysis. Lasting improvements can reside in policy weights, persistent memory, executable skills, tools, and code; the robot's body and hardware also shape what it can learn and do.
+
+![Six levels of learning autonomy, from engineered control to improving the learning system.](assets/research-landscape.png)
 
 <a id="news"></a>
 
@@ -22,11 +28,11 @@
 
 - **2026-12-04** — **[arXiv Release]** Our paper *Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots* is now live on [arXiv (2612.05701)](https://arxiv.org/abs/2612.05701), alongside the [interactive project page](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/) and this companion repository.
 
-In many robot systems, people still decide what experience to collect, when to learn, and which updates to retain. **Levels of Embodied Intelligence (LoEI)** treats a robot's ability to manage its own learning as part of embodied intelligence, alongside the breadth of tasks it can perform.
+<a id="video"></a>
 
-We take the **complete deployed system** as the unit of analysis. Lasting improvements can reside in policy weights, persistent memory, executable skills, tools, and code; the robot's body and hardware also shape what it can learn and do.
+## Overview video
 
-![Six levels of learning autonomy, from engineered control to improving the learning system.](assets/research-landscape.png)
+https://github.com/user-attachments/assets/7b2e1d39-8644-4716-8516-3560e3b30ac4
 
 <a id="six-levels"></a>
 
@@ -258,6 +264,7 @@ The following papers and official resources support the technical directions dis
 - **ENPIRE: Agentic Robot Policy Self-Improvement in the Real World**. *CoRL 2026 (accepted)*. [[Paper]](https://arxiv.org/abs/2606.19980) [[Code]](https://github.com/NVlabs/ENPIRE) [[Project]](https://research.nvidia.com/labs/gear/enpire/)
 - **Find Something You Can't Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2609.32069)
 - **GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness for Variational Automation Tasks**. *CoRL 2026*. [[Paper]](https://openreview.net/forum?id=C96z0RnFh8)
+- **Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2611.39816)
 - **InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2610.23098)
 - **Learning While Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2605.00416)
 - **RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2609.29394)

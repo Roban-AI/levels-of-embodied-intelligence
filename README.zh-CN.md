@@ -12,9 +12,15 @@
 [![论文清单](assets/badges/catalog.svg)](#paper-list)
 [![参与贡献](assets/badges/contribute.svg)](CONTRIBUTING.md)
 
-[**arXiv 论文**](https://arxiv.org/abs/2612.05701) · [**PDF**](https://arxiv.org/pdf/2612.05701) · [**项目页面**](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/) · [最新动态](#news) · [论文清单](#paper-list) · [引用](#citation)
+[**arXiv 论文**](https://arxiv.org/abs/2612.05701) · [**PDF**](https://arxiv.org/pdf/2612.05701) · [**项目页面**](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/) · [最新动态](#news) · [视频概览](#video) · [论文清单](#paper-list) · [引用](#citation)
 
 </div>
+
+在许多机器人系统中，收集什么经验、何时学习、保留哪些更新，仍由人来决定。**具身智能分级（LoEI）**把机器人管理自身学习的能力视为具身智能的一部分，与其能够胜任的任务广度一起考察。
+
+我们关注的是**完整的部署系统**。持久改进可以发生在策略权重、持久记忆、可执行技能、工具和代码中；机器人的形态与硬件，也会影响它能学习什么、如何行动。
+
+![学习自主性的六个等级：从工程化控制到改进学习系统。](assets/research-landscape.png)
 
 <a id="news"></a>
 
@@ -22,11 +28,11 @@
 
 - **2026-12-04** — **[arXiv 发布]** 论文《具身智能分级：迈向自进化机器人的愿景与路线图》已正式上线 [arXiv (2612.05701)](https://arxiv.org/abs/2612.05701)，配套[交互式项目主页](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/)与本开源仓库同步公开。
 
-在许多机器人系统中，收集什么经验、何时学习、保留哪些更新，仍由人来决定。**具身智能分级（LoEI）**把机器人管理自身学习的能力视为具身智能的一部分，与其能够胜任的任务广度一起考察。
+<a id="video"></a>
 
-我们关注的是**完整的部署系统**。持久改进可以发生在策略权重、持久记忆、可执行技能、工具和代码中；机器人的形态与硬件，也会影响它能学习什么、如何行动。
+## 视频概览
 
-![学习自主性的六个等级：从工程化控制到改进学习系统。](assets/research-landscape.png)
+https://github.com/user-attachments/assets/7b2e1d39-8644-4716-8516-3560e3b30ac4
 
 <a id="six-levels"></a>
 
@@ -258,6 +264,7 @@
 - **ENPIRE: Agentic Robot Policy Self-Improvement in the Real World**. *CoRL 2026 (accepted)*. [[Paper]](https://arxiv.org/abs/2606.19980) [[Code]](https://github.com/NVlabs/ENPIRE) [[Project]](https://research.nvidia.com/labs/gear/enpire/)
 - **Find Something You Can't Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2609.32069)
 - **GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness for Variational Automation Tasks**. *CoRL 2026*. [[Paper]](https://openreview.net/forum?id=C96z0RnFh8)
+- **Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2611.39816)
 - **InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2610.23098)
 - **Learning While Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2605.00416)
 - **RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2609.29394)

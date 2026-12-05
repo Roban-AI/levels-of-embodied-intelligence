@@ -8356,6 +8356,80 @@
       "links": {
         "paper": "https://doi.org/10.1109/ICASSP40776.2020.9053900"
       }
+    },
+    {
+      "id": "hardwarersi",
+      "name": "HardwareRSI",
+      "title": "Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "summary": {
+        "en": "Closed-loop manipulation agent that diagnoses hardware limits from execution feedback and iteratively redesigns CAD-defined end-effectors and sensor placements across 36 simulated tasks and a physical box-lift trial.",
+        "zh": "闭环操作智能体根据执行反馈定位硬件瓶颈，并通过 CAD 代码迭代重设计末端执行器与传感器布局，在 36 项仿真任务及真机搬箱试验中验证硬件递归自改进。"
+      },
+      "topics": [
+        {
+          "topic": "improvement",
+          "subtopic": "agent-improvement"
+        }
+      ],
+      "registry_names": [],
+      "reading": {
+        "status": "primary-paper-read",
+        "source": "https://arxiv.org/abs/2611.39816",
+        "location": "Sections I, III, IV-A--IV-C, V (arXiv:2611.39816v1, read 2026-12-05)"
+      },
+      "links": {
+        "paper": {
+          "status": "available",
+          "url": "https://arxiv.org/abs/2611.39816",
+          "verified_on": "2026-12-05",
+          "provenance": [
+            "https://arxiv.org/abs/2611.39816"
+          ]
+        },
+        "code": {
+          "url": null,
+          "status": "not_found",
+          "verified_on": "2026-12-05",
+          "provenance": [
+            "https://arxiv.org/abs/2611.39816"
+          ],
+          "note": "No public code repository URL linked in the arXiv:2611.39816v1 abstract or PDF."
+        },
+        "project": {
+          "url": null,
+          "status": "not_found",
+          "verified_on": "2026-12-05",
+          "provenance": [
+            "https://arxiv.org/abs/2611.39816"
+          ],
+          "note": "No standalone project page URL linked in the arXiv:2611.39816v1 abstract or PDF."
+        },
+        "data": {
+          "url": null,
+          "status": "not_found",
+          "verified_on": "2026-12-05",
+          "provenance": [
+            "https://arxiv.org/abs/2611.39816"
+          ],
+          "note": "HardwareRSI-Bench tasks are described in the paper; no external download URL linked in arXiv:2611.39816v1."
+        },
+        "model": {
+          "url": null,
+          "status": "not_found",
+          "verified_on": "2026-12-05",
+          "provenance": [
+            "https://arxiv.org/abs/2611.39816"
+          ],
+          "note": "Uses GPT-6 Astra via Codex CLI; no released weights linked in arXiv:2611.39816v1."
+        }
+      },
+      "kind": "paper",
+      "source": {
+        "kind": "literature-update",
+        "url": "https://arxiv.org/abs/2611.39816"
+      }
     }
   ],
   "manuscript_references": {

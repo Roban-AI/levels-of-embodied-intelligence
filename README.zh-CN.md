@@ -26,6 +26,7 @@
 
 ## 最新动态
 
+- **2026-12-08** — **[媒体报道]** LoEI 获[具身智能之心报道](https://mp.weixin.qq.com/s/NhvtDVSUPFZMxqPmLCmfew)。
 - **2026-12-04** — **[arXiv 发布]** 论文《具身智能分级：迈向自进化机器人的愿景与路线图》已正式上线 [arXiv (2612.05701)](https://arxiv.org/abs/2612.05701)，配套[交互式项目主页](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/)与本开源仓库同步公开。
 
 <a id="video"></a>

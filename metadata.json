@@ -244,6 +244,11 @@
   },
   "news": [
     {
+      "date": "2026-12-08",
+      "en": "**[Media]** LoEI is featured in a [report by 具身智能之心 (WeChat)](https://mp.weixin.qq.com/s/NhvtDVSUPFZMxqPmLCmfew).",
+      "zh": "**[媒体报道]** LoEI 获[具身智能之心报道](https://mp.weixin.qq.com/s/NhvtDVSUPFZMxqPmLCmfew)。"
+    },
+    {
       "date": "2026-12-04",
       "en": "**[arXiv Release]** Our paper *Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots* is now live on [arXiv (2612.05701)](https://arxiv.org/abs/2612.05701), alongside the [interactive project page](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/) and this companion repository.",
       "zh": "**[arXiv 发布]** 论文《具身智能分级：迈向自进化机器人的愿景与路线图》已正式上线 [arXiv (2612.05701)](https://arxiv.org/abs/2612.05701)，配套[交互式项目主页](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/)与本开源仓库同步公开。"

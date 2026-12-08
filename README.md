@@ -26,6 +26,7 @@ We take the **complete deployed system** as the unit of analysis. Lasting improv
 
 ## News
 
+- **2026-12-08** — **[Media]** LoEI is featured in a [report by 具身智能之心 (WeChat)](https://mp.weixin.qq.com/s/NhvtDVSUPFZMxqPmLCmfew).
 - **2026-12-04** — **[arXiv Release]** Our paper *Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots* is now live on [arXiv (2612.05701)](https://arxiv.org/abs/2612.05701), alongside the [interactive project page](https://roban-ai.github.io/blog/levels-of-embodied-intelligence/) and this companion repository.
 
 <a id="video"></a>

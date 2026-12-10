@@ -8430,6 +8430,159 @@
         "kind": "literature-update",
         "url": "https://arxiv.org/abs/2611.39816"
       }
+    },
+    {
+      "id": "elastra",
+      "name": "Elastra",
+      "title": "Elastra: A Simulation Framework for Elastic Bodies",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "summary": {
+        "en": "MuJoCo-based simulation framework modeling vertical deformation, elastic coupling, and rebound of compliant surfaces such as mattresses and trampolines, validated against real mattress load curves and used to train Unitree G1 residual get-up policies.",
+        "zh": "基于 MuJoCo 的弹性体表面仿真框架，建模床垫与蹦床等柔顺表面的垂向变形、弹性耦合与回弹动力学，经实测床垫载荷曲线验证并用于训练 Unitree G1 残差起身策略。"
+      },
+      "topics": [
+        {
+          "topic": "world-models"
+        }
+      ],
+      "registry_names": [],
+      "reading": {
+        "status": "primary-paper-read",
+        "source": "https://arxiv.org/abs/2611.15112",
+        "location": "Abstract, Sections 1--6 and Appendix (arXiv:2611.15112v1, read 2026-12-10)"
+      },
+      "links": {
+        "paper": {
+          "status": "available",
+          "url": "https://arxiv.org/abs/2611.15112",
+          "verified_on": "2026-12-10",
+          "provenance": [
+            "https://arxiv.org/abs/2611.15112"
+          ]
+        },
+        "code": {
+          "url": "https://github.com/WhymustIhaveaname/elastra",
+          "status": "available",
+          "verified_on": "2026-12-10",
+          "provenance": [
+            "https://github.com/Roban-AI/levels-of-embodied-intelligence/issues/2",
+            "https://github.com/WhymustIhaveaname/elastra"
+          ],
+          "note": "Official repository containing MuJoCo mattress/trampoline models, evaluation and training code, Git LFS initial states, and trained residual policies."
+        },
+        "project": {
+          "url": "https://github.com/yichg/elastra",
+          "status": "available",
+          "verified_on": "2026-12-10",
+          "provenance": [
+            "https://arxiv.org/abs/2611.15112",
+            "https://github.com/yichg/elastra",
+            "https://github.com/Roban-AI/levels-of-embodied-intelligence/issues/2"
+          ],
+          "note": "Project showcase repository linked in arXiv:2611.15112v1 hosting the project video and Hugging Face checkpoint links."
+        },
+        "data": {
+          "url": null,
+          "status": "not_found",
+          "verified_on": "2026-12-10",
+          "provenance": [
+            "https://github.com/WhymustIhaveaname/elastra"
+          ],
+          "note": "Initial states and MuJoCo surface models are bundled via Git LFS in the official code repository."
+        },
+        "model": {
+          "url": "https://huggingface.co/chugangyi/elastra-host-residual",
+          "status": "available",
+          "verified_on": "2026-12-10",
+          "provenance": [
+            "https://github.com/yichg/elastra",
+            "https://huggingface.co/chugangyi/elastra-host-residual"
+          ],
+          "note": "Trained HoST residual checkpoint on Hugging Face; the ProtoMotions residual checkpoint is also hosted at https://huggingface.co/chugangyi/elastra-protomotions-residual."
+        }
+      },
+      "kind": "paper",
+      "source": {
+        "kind": "literature-update",
+        "url": "https://arxiv.org/abs/2611.15112"
+      }
+    },
+    {
+      "id": "renormalization-for-robotics",
+      "name": "Renormalization for Robotics",
+      "title": "Effective Parameters, Real Behavior: Renormalization for Robotics -- From Infinite Electron Mass to Sim-to-Real Gap",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "summary": {
+        "en": "Renormalization perspective on the sim-to-real gap using effective, resolution- and frequency-dependent simulator parameters, deriving closed-form finite-frequency PD damping and inertia corrections alongside rope, underwater swimming, and multi-simulator studies.",
+        "zh": "从重整化视角弥合 Sim-to-Real 鸿沟，采用依赖仿真频率与分辨率的有效参数吸收省略物理细节，推导有限频率 PD 控制的闭式阻尼与惯量修正，并结合绳索操作、水下仿生鱼与跨仿真器实验给出四步实践流程。"
+      },
+      "topics": [
+        {
+          "topic": "world-models"
+        }
+      ],
+      "registry_names": [],
+      "reading": {
+        "status": "primary-paper-read",
+        "source": "https://arxiv.org/abs/2607.24079",
+        "location": "Abstract, Sections 1--6 and Appendix A (arXiv:2607.24079v1, read 2026-12-10)"
+      },
+      "links": {
+        "paper": {
+          "status": "available",
+          "url": "https://arxiv.org/abs/2607.24079",
+          "verified_on": "2026-12-10",
+          "provenance": [
+            "https://arxiv.org/abs/2607.24079"
+          ]
+        },
+        "code": {
+          "url": "https://github.com/WhymustIhaveaname/R4R",
+          "status": "available",
+          "verified_on": "2026-12-10",
+          "provenance": [
+            "https://github.com/Roban-AI/levels-of-embodied-intelligence/issues/2",
+            "https://github.com/WhymustIhaveaname/R4R"
+          ],
+          "note": "Official repository with pendulum and double-pendulum effective-parameter experiments across MuJoCo, Isaac Sim (PhysX), and MuJoCo Warp."
+        },
+        "project": {
+          "url": null,
+          "status": "not_found",
+          "verified_on": "2026-12-10",
+          "provenance": [
+            "https://arxiv.org/abs/2607.24079",
+            "https://github.com/WhymustIhaveaname/R4R"
+          ],
+          "note": "No separate project website linked in arXiv:2607.24079v1 or R4R repository."
+        },
+        "data": {
+          "url": null,
+          "status": "not_found",
+          "verified_on": "2026-12-10",
+          "provenance": [
+            "https://arxiv.org/abs/2607.24079",
+            "https://github.com/WhymustIhaveaname/R4R"
+          ],
+          "note": "Experimental scripts and figures are hosted directly in the R4R code repository."
+        },
+        "model": {
+          "url": null,
+          "status": "not_found",
+          "verified_on": "2026-12-10",
+          "provenance": [
+            "https://arxiv.org/abs/2607.24079"
+          ],
+          "note": "Analytical and simulator-parameter calibration study; no neural network checkpoint."
+        }
+      },
+      "kind": "paper",
+      "source": {
+        "kind": "literature-update",
+        "url": "https://arxiv.org/abs/2607.24079"
+      }
     }
   ],
   "manuscript_references": {

@@ -239,6 +239,7 @@ The following papers and official resources support the technical directions dis
 - **NestedVLA: Learning to Consolidate and Generate Skills for Vision-Language-Action Models**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2610.23271)
 - **World In-Context Learning for Agentic Robot Manipulation**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2611.12885) [[Code]](https://github.com/ArcheOne-AI/RoboScript) [[Project]](https://archeone-ai.github.io/RoboScript/)
 - **Robotic Ultra-Long-Horizon Manipulation Skills via Human-guided Lifelong Code Generation**. *IEEE Robotics and Automation Letters, 2026*. [[Paper]](https://arxiv.org/abs/2509.18597v3)
+- **Self-Shot In-Context Learning for Robot-Use Agents**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2612.20074) [[Code]](https://github.com/ai-nuts/self-shot-code) [[Project]](https://ai-nuts.github.io/self-shot/)
 - **SynthICL: Scalable In-context Imitation Learning with Synthetic Data**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2606.08154)
 - **TARSphere: A Robot-Oriented Full-Stack Framework for Long-Horizon Embodied Agents in Evolving Physical and Social Environments**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2610.30043)
 - **When Plans Change, Remember: Replanning-Guided Visual Memory for Vision-Language-Action Models**. *arXiv, 2026*. [[Paper]](https://arxiv.org/abs/2610.22556)

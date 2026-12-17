@@ -8664,6 +8664,86 @@
         "kind": "literature-update",
         "url": "https://arxiv.org/abs/2612.15352"
       }
+    },
+    {
+      "id": "self-shot",
+      "name": "Self-Shot",
+      "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "summary": {
+        "en": "Deployment-time self-shot in-context learning loop (Slice, Judge, Compose, Revise) that lets a frozen foundation-model robot policy assemble, update, and retire its own in-context demonstrations from streamed episodes—including partial successes from failed runs—without expert data, rewards, simulator state, or weight updates; evaluated across all 42 RoboDojo tasks, 10 RoboTwin 2.0 tasks, and 3 real Franka Panda tasks.",
+        "zh": "部署期自举上下文学习闭环（Slice、Judge、Compose、Revise），让冻结权重的通用基础模型机器人策略在无专家示教、无奖励、无仿真器状态、无参数更新的流式部署中，从自身（含失败）回合中切分并合成、更新与淘汰上下文示范；在 42 项 RoboDojo 任务、10 项 RoboTwin 2.0 任务及 3 项真机 Franka Panda 任务上验证。"
+      },
+      "topics": [
+        {
+          "topic": "memory",
+          "subtopic": "in-context-learning"
+        },
+        {
+          "topic": "improvement",
+          "subtopic": "agent-improvement"
+        }
+      ],
+      "registry_names": [],
+      "reading": {
+        "status": "primary-paper-read",
+        "source": "https://arxiv.org/abs/2612.20074",
+        "location": "Abstract, Sections 1--5 (arXiv:2612.20074v1, read 2026-12-17)"
+      },
+      "links": {
+        "paper": {
+          "status": "available",
+          "url": "https://arxiv.org/abs/2612.20074",
+          "verified_on": "2026-12-17",
+          "provenance": [
+            "https://arxiv.org/abs/2612.20074"
+          ]
+        },
+        "code": {
+          "status": "available",
+          "url": "https://github.com/ai-nuts/self-shot-code",
+          "verified_on": "2026-12-17",
+          "provenance": [
+            "https://ai-nuts.github.io/self-shot/",
+            "https://github.com/ai-nuts/self-shot-code"
+          ]
+        },
+        "project": {
+          "status": "available",
+          "url": "https://ai-nuts.github.io/self-shot/",
+          "verified_on": "2026-12-17",
+          "provenance": [
+            "https://arxiv.org/abs/2612.20074",
+            "https://ai-nuts.github.io/self-shot/"
+          ]
+        },
+        "data": {
+          "url": null,
+          "status": "not_found",
+          "verified_on": "2026-12-17",
+          "provenance": [
+            "https://arxiv.org/abs/2612.20074",
+            "https://github.com/ai-nuts/self-shot-code"
+          ],
+          "note": "Evaluates on existing RoboDojo and RoboTwin 2.0 benchmarks plus three real Franka Panda tasks; no standalone dataset download linked."
+        },
+        "model": {
+          "url": null,
+          "status": "not_found",
+          "verified_on": "2026-12-17",
+          "provenance": [
+            "https://arxiv.org/abs/2612.20074",
+            "https://github.com/ai-nuts/self-shot-code"
+          ],
+          "note": "Training-free in-context learning over frozen foundation models (GPT-6.2 Astra, GPT-6 Astra, Claude Opus 5.5); no trained model weights released."
+        }
+      },
+      "kind": "paper",
+      "source": {
+        "kind": "literature-update",
+        "url": "https://arxiv.org/abs/2612.20074"
+      }
     }
   ],
   "manuscript_references": {
